@@ -1,0 +1,16 @@
+<h1>Painel de Produção</h1>
+<h2>Total Produzido: {{ total }}</h2>
+
+<table>
+    <tr><th>data</th><th>turno</th><th>produto</th><th>quantidade</th><th>refugo</th></tr>
+    {% for item in dados %}
+        <tr>
+        <td>{{ item["data"] }}</td>
+        <td>{{ item["turno"] }}</td>
+        <td>{{ item["produto"] }}</td>
+        <td>{{ item["quantidade"] }}</td>
+        <td>{{ item["refugo"] }}</td>
+        </tr>
+
+    {% endfor %}
+</table>
