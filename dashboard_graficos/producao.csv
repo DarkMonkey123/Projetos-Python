@@ -1,0 +1,10 @@
+data,turno,produto,quantidade,meta,refugo
+2024-01-01,Manhã,Produto_A,450,500,12
+2024-01-01,Tarde,Produto_A,510,500,8
+2024-01-01,Noite,Produto_B,380,400,20
+2024-01-02,Manhã,Produto_B,420,400,5
+2024-01-02,Tarde,Produto_A,495,500,15
+2024-01-02,Noite,Produto_A,530,500,6
+2024-01-03,Manhã,Produto_B,390,400,18
+2024-01-03,Tarde,Produto_B,410,400,9
+2024-01-03,Noite,Produto_A,475,500,11
